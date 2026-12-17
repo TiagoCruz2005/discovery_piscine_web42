@@ -1,0 +1,15 @@
+body {
+	display: grid;
+	min-height: 100vh;
+	margin: 0;
+	place-items: center;
+}
+
+#baloon {
+	transition-duration: 0.5s;
+	width: 200px;
+	height: 200px;
+	border-radius: 50%;
+	background-color: red;
+	cursor: pointer;
+}

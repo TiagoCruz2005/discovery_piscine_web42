@@ -1,0 +1,60 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+body {
+    padding: 0;
+}
+
+.FirstImage {
+    background-image: url("montanha.jpg");
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    
+    justify-content: center;
+    align-items: center;
+}
+
+.SecondImage {
+    background-image: url("montagne.jpg");
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    justify-content: center;
+    align-items: center;
+}
+
+.black  {
+    height: 15vh;
+    background-color: black;
+    text-align: center;
+    font-size: 3vh;
+    font-style: italic;
+    color: white;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+.message {
+    height: 10vh;
+    width: 25vh;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.200);
+    font-size: 3vh;
+    color: yellow;
+}

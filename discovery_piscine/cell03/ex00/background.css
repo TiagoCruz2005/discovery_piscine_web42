@@ -1,0 +1,9 @@
+* {
+    padding: 10;
+    margin: 10;
+}
+
+body {
+    background-color: white;
+    transition-duration: 0.5s;
+}
